@@ -1,7 +1,7 @@
 # coding=utf-8
 from setuptools import setup, find_packages
 
-version = "4.2.18.dev0"
+version = "4.2.18"
 
 setup(
     name="Products.MeetingLalouviere",

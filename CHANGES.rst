@@ -3,7 +3,7 @@ Products.MeetingLalouviere Changelog
 
 The Products.MeetingCommunes version must be the same as the Products.PloneMeeting version
 
-4.2.18 (unreleased)
+4.2.18 (2026-12-16)
 -------------------
 
 - Disable the `return_to_proposing_group_with_before_last_validation WFA`.
