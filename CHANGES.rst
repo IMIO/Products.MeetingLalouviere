@@ -3,6 +3,12 @@ Products.MeetingLalouviere Changelog
 
 The Products.MeetingCommunes version must be the same as the Products.PloneMeeting version
 
+4.2.19 (unreleased)
+-------------------
+
+- Nothing changed yet.
+
+
 4.2.18 (2026-12-16)
 -------------------
 
